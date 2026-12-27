@@ -13,6 +13,7 @@ interface AboutModalProps {
 }
 
 const RELEASE_PANEL_URL = 'https://software-release-panel.vercel.app/';
+const GITHUB_PROFILE_URL = 'https://github.com/mdmehedihasan3580';
 const FALLBACK_VERSION = '1.0.2';
 
 export function AboutModal({ open, settings, onClose }: AboutModalProps) {
@@ -147,6 +148,17 @@ export function AboutModal({ open, settings, onClose }: AboutModalProps) {
             <p className="mt-2 truncate text-center font-mono-num text-[10px] text-slate-500 dark:text-[#A5BFBC]">
               software-release-panel.vercel.app
             </p>
+            <div className="mt-2.5 flex items-center justify-center border-t border-slate-200/70 pt-2.5 dark:border-[#25413E]">
+              <a
+                href={GITHUB_PROFILE_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-[11px] font-medium text-[#008477] transition-colors hover:underline dark:text-[#60E5C6]"
+              >
+                <span className="font-mono-num">github.com/mdmehedihasan3580</span>
+                <ExternalLink className="h-3 w-3 shrink-0" />
+              </a>
+            </div>
           </div>
 
           <button
